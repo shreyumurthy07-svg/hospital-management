@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables & API keys (keep template only)
+.env
+.env.*
+!.env.example
+*.env
+
+# Secret keys & service account credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*serviceAccount*.json
+*firebase-adminsdk*.json
+credentials.json
+
+# Build outputs & logs
+dist/
+client/dist/
+build/
+*.log
+npm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

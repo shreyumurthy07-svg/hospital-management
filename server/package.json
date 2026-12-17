@@ -1,0 +1,25 @@
+{
+  "name": "mediconnect-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch-path=controllers --watch-path=routes --watch-path=services --watch-path=middleware --watch-path=config --watch-path=utils --watch-path=server.js server.js",
+    "seed": "node utils/seedData.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "firebase-admin": "^12.7.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "socket.io": "^4.8.1",
+    "helmet": "^8.0.0",
+    "express-rate-limit": "^7.4.1",
+    "express-validator": "^7.2.0",
+    "axios": "^1.7.7",
+    "uuid": "^10.0.0"
+  }
+}
+
